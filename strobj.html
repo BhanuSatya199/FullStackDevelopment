@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>String and Object Operations</title>
+</head>
+<body>
+  <script>
+    // String operations
+    var s = " thUBU";
+    console.log(s);                        // " thUBU"
+    console.log(s.toLocaleLowerCase());   // " thubu"
+    console.log(s.toLocaleUpperCase());   // " THUBU"
+    console.log(s.length);                // 6 (includes space at the beginning)
+    console.log(s.indexOf("U"));          // 4
+    console.log(s.lastIndexOf("U"));      // 5
+    console.log(s.replace("h", "H"));     // " tHUBU"
+    console.log(s.replaceAll("U", "1"));  // " th1B1"
+    console.log(s.split(","));            // [" thUBU"]
+    console.log(s.trim().length);         // 5 (space trimmed)
+
+    // Object operations
+    var d = {
+      99: 2,
+      "thub": 100,
+      start: function () {
+        console.log("Hello");
+      }
+    };
+
+    console.log(d["start"]); // function reference
+    d.start();               // Calls the function and prints "Hello"
+    console.log(d["99"]);    // Access number key (stored as string "99") → 2
+    console.log(d.thub); 
+    console.log(Object.keys(d)) 
+      // 100
+      var e={}
+      d[100]=2
+      console.log(d[100])
+
+  </script>
+</body>
+</html>

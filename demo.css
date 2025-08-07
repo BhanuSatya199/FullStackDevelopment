@@ -1,0 +1,19 @@
+
+
+.login-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  color: #333;
+  font-size: 16px;
+}
+
+/* .material-icons  */
+  font-size: 24px;
+  vertical-align: middle;
+}
+
+.dropdown-icon {
+  font-size: 20px;
+}

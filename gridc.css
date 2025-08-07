@@ -1,0 +1,36 @@
+.parent{
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr ;
+    display:grid;
+    height:1000px;
+    width:1000px;
+    border:2px solid black;
+}
+.child1,.child2,.child3,.child4{
+    height:300px;
+    width: 300px;
+    font-size:80px;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    border:2px solid blue;
+}
+.child1{
+    justify-self:end;
+    align-self:end;
+    background-color: aquamarine;
+
+}
+.child2{
+    justify-self:start;
+    align-self:end;
+    background-color: hotpink;
+}
+.child3{
+    justify-self:end;
+    align-self:start;
+    background-color: lightblue;
+}
+.child4{
+    background-color: thistle;
+}

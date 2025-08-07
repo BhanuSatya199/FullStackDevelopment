@@ -1,0 +1,29 @@
+.parent{
+    flex-direction: row;
+    display:flex;
+    flex-wrap: wrap;
+    height:400px;
+    width:400px;
+    border: 2px solid black;
+    /* justify-content: start;
+    align-items: end; */
+}
+.child1,.child2,.child3,.child4,.child5{
+    height: 100px;
+    width: 100px;
+}
+.child1{
+    background-color: aqua;
+}
+.child2{
+    background-color: chocolate;
+}
+.child3{
+    background-color: blue;
+}
+.child4{
+    background-color: greenyellow;
+}
+.child5{
+    background-color: antiquewhite;
+}

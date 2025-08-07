@@ -1,0 +1,15 @@
+.tab {
+  border-collapse: collapse;
+  width: 400px;
+  margin: 20px auto;
+  height:400px;
+}
+
+.r {
+    background-color: blanchedalmond;
+}
+
+.c {
+  border: 1px solid #333;
+  padding: 10px 15px;
+}
